@@ -1,3 +1,3 @@
-Introduction
+## Introduction
 
-Getting started
+## Getting started
